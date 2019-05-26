@@ -5,7 +5,7 @@ This wiki is intended to be a place to address a lot of general questions people
 ### [[Alumni|Alumni]]  
 Communication among team members is important. Often times, it's nice to be able to ask people that have been in your shoes about what to do. Look here for mechanical subteam alumni and their email addresses to ask them questions you might have.
 ___
-### [[Guidelines|Guidelines]]  
+### [[Memes|Memes]]  
 What do I want to put here?
 ___
 ### [[Mechanical Repository|Mechanical Repository]]  

@@ -20,6 +20,6 @@ _adhikara.pb@gmail.com_
 ## 2019 - 2020
 ### Johnathan (Jack) Corbin
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/jack.jpg]]
-**Aeronautical Engineering**
-_Class of 2020_
+**Aeronautical Engineering**  
+_Class of 2020_  
 _jackcorbin8@gmail.com_

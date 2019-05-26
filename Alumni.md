@@ -1,16 +1,18 @@
 The team re-branded during the 2016 - 2017 school year when the NASA Sample Return Challenge was discontinued. This was when the team decided to start pursuing the University Rover Challenge and adopted the current team organizational structure. The following is a list of mechanical subteam leads that have been in position since 2016. In the future, maybe even full member lists will be composed for the team each year.
 
-### 2016 - 2017
+## 2016 - 2017
 
-### 2017 - 2018
-Adhikara Budhyhartono  
+## 2017 - 2018
+### Adhikara Budhyhartono  
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/adhikara.jpg]]  
 **Aeronautical Engineering**  
 _Class of 2019_  
 
-### 2018 - 2019
-Adhikara Budhyhartono
+## 2018 - 2019
+### Adhikara Budhyhartono
+[[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/adhikara.jpg]] 
 **Aeronautical Engineering**  
 _Class of 2019_  
 
-### 2019 - 2020
+## 2019 - 2020
+### Johnathan (Jack) Corbin

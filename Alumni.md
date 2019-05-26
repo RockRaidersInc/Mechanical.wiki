@@ -7,12 +7,14 @@ The team re-branded during the 2016 - 2017 school year when the NASA Sample Retu
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/adhikara.jpg]]  
 **Aeronautical Engineering**  
 _Class of 2019_  
+_adhikara.pb@gmail.com_
 
 ## 2018 - 2019
 ### Adhikara Budhyhartono
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/adhikara.jpg]] 
 **Aeronautical Engineering**  
 _Class of 2019_  
+_adhikara.pb@gmail.com_
 
 ## 2019 - 2020
 ### Johnathan (Jack) Corbin

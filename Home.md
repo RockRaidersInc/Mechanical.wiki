@@ -6,7 +6,7 @@ This wiki is intended to be a place to address a lot of general questions people
 Communication among team members is important. Often times, it's nice to be able to ask people that have been in your shoes about what to do. Look here for mechanical subteam alumni and their email addresses to ask them questions you might have.
 ___
 ### [[Memes|Memes]]  
-What do I want to put here?
+Legends and oral histories passed down through the generations reside here. A gateway to every inside joke the team has produced since this wikis inception.
 ___
 ### [[Mechanical Repository|Mechanical Repository]]  
 Look here for rules on how to utilize the mechanical repository and to keep it properly maintained.

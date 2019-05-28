@@ -1,5 +1,9 @@
 # Driving by Thanksgiving
 
+"Driving by Thanksgiving" is commonly said in reference to mechanical team progress or lack thereof. It originated in November 2016 as an estimate of the rover's capabilities by the end of the month. The rover was [driving by early 2019](https://www.youtube.com/watch?v=zr3KvcCyVLw).
+
 # Sawcon
 
 [Video](http://www.youtube.com/watch?feature=player_embedded&v=SUadrQZVJZM)
+
+_Sawcon_ is a derivative of [Ligma](https://knowyourmeme.com/memes/ligma) and was successfully used on Project Manager Shu-nong Wu on January 15th, 2019.

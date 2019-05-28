@@ -1,6 +1,6 @@
 # Driving by Thanksgiving
 
-"Driving by Thanksgiving" is commonly said in reference to mechanical team progress or lack thereof. It originated in November 2016 as an estimate of the rover's capabilities by the end of the month. The rover was [driving by early 2019](https://www.youtube.com/watch?v=zr3KvcCyVLw).
+"Driving by Thanksgiving" is commonly said in reference to the mechanical team's progress or lack thereof. It originated in November 2016 as an estimate of the rover's capabilities by the end of the month. The rover was [driving by early 2019](https://www.youtube.com/watch?v=zr3KvcCyVLw).
 
 # Sawcon
 

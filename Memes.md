@@ -7,3 +7,7 @@
 [Video](http://www.youtube.com/watch?feature=player_embedded&v=SUadrQZVJZM)
 
 _Sawcon_ is a derivative of [Ligma](https://knowyourmeme.com/memes/ligma) and was successfully used on Project Manager Shu-nong Wu on January 15th, 2019.
+
+# SAR Demo Cut 2
+
+[Video](https://www.youtube.com/watch?v=ksY6ooEK1Bc&feature=youtu.be)

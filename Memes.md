@@ -11,3 +11,19 @@ _Sawcon_ is a derivative of [Ligma](https://knowyourmeme.com/memes/ligma) and wa
 # SAR Demo Cut 2
 
 [Video](https://www.youtube.com/watch?v=ksY6ooEK1Bc&feature=youtu.be)
+
+# Chilli
+
+[[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/chilli.jpg]]
+
+# Rover Suicide
+
+[[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/suicide.jpg]]
+
+# Surprised Shu-Nong
+
+[[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/surprised.png]]
+
+# URC Let Me In
+
+[[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/urc.png]]

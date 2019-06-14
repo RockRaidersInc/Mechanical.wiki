@@ -15,8 +15,8 @@ Fill this in yourself
 _Class of 2019_  
 _adhikara.pb@gmail.com_
 
-Shu-Nong Wu
-**Electrical Engineering / CSE**
+### Shu-Nong Wu
+**Electrical Engineering / CSE**  
 _Class of 2018_ (finished coterm in 2019)
 
 ## 2018 - 2019

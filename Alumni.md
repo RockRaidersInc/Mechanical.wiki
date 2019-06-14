@@ -4,6 +4,8 @@ The team re-branded during the 2016 - 2017 school year when the NASA Sample Retu
 ### Ryan MacKenzie
 Fill this in yourself
 
+### Judy Zhang
+
 ## 2017 - 2018
 ### Adhikara Budhyhartono  
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Team%20Photos/adhikara.jpg]]  

@@ -7,7 +7,7 @@ The team refers to CII 1044, CII 1038, and the Highbay as the Lab, Lounge, and H
 * [Highbay](#highbay)
 * [Shop Rules](#shop-rules)
 
-Most importantly, remember that we are guests of CATS. We work in CATS space, we need to leave it clean and put away any and all tools we use.
+**Most importantly, remember that we are guests of CATS. We work in CATS space, we need to leave it clean and put away any and all tools we use.**
 
 ## The Lab
 

@@ -15,10 +15,12 @@ _Sawcon_ is a derivative of [Ligma](https://knowyourmeme.com/memes/ligma) and wa
 # Chilli
 
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/chilli.jpg]]
+Lots of snow outside was getting in the way of autonomous traversal development. For some reason David M thought this was funny.
 
 # Rover Suicide
 
 [[https://github.com/RockRaidersInc/Mechanical/blob/master/Miscellaneous/Photos/Memes/suicide.jpg]]
+The rover pre-IGVC 2019 had a knack for getting close to a barrel then spinning in a circle, hitting it's e-stop in the process. This also happened at the competition on the practice course.
 
 # Surprised Shu-Nong
 
